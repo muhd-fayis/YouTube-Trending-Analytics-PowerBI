@@ -57,7 +57,7 @@ Provides a high-level overview of YouTube trending performance through key metri
 
 <!-- Add screenshot: assets/category_analysis.png -->
 
-![Category Analysis](assets/category_analysis.png)
+![Category Analysis](assets/category_Analysis.png)
 
 Explores video performance across different YouTube categories and identifies category-level trends.
 
@@ -65,7 +65,7 @@ Explores video performance across different YouTube categories and identifies ca
 
 <!-- Add screenshot: assets/channel_analysis.png -->
 
-![Channel Analysis](assets/channel_analysis.png)
+![Channel Analysis](assets/channel_Analysis.png)
 
 Compares channels based on total viewership, engagement rate, and like ratio.
 
@@ -73,7 +73,7 @@ Compares channels based on total viewership, engagement rate, and like ratio.
 
 <!-- Add screenshot: assets/video_analysis.png -->
 
-![Video Analysis](assets/video_analysis.png)
+![Video Analysis](assets/video_Analysis.png)
 
 Provides a detailed view of individual video performance and engagement metrics.
 
