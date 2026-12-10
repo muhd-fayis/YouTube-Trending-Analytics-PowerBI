@@ -210,21 +210,37 @@ These measures support channel-level comparisons and help evaluate audience inte
 ## 📁 Repository Structure
 
 ```text
+## 📁 Repository Structure
+
+```text
 YouTube-Trending-Analytics-PowerBI/
-│
-├── README.md
-│
-├── dashboard/
-│   └── YouTube_Trending_Analytics.pbix
 │
 ├── assets/
 │   ├── overview.png
-│   ├── category_analysis.png
-│   ├── channel_analysis.png
-│   └── video_analysis.png
+│   ├── Category_Analysis.png
+│   ├── Channel_Analysis.png
+│   └── Video_Analysis.png
 │
-└── data/
-    └── Dataset.md
+├── dashboard/
+│   ├── YouTube_Trending_Analytics.pbix
+│  
+│
+├── data/
+│   └── Dataset.md
+│
+├── documentation/
+│   ├── Data_Cleaning.md
+│   ├── Data_Cleaning.md
+│   └── Data_Model.md
+│
+├── presentation/
+│   └── Youtube_Analytics_Presenatation.pdf
+│
+├── .gitignore
+├── LICENSE
+└── README.md
+```
+
 ```
 
 ---
