@@ -1,0 +1,25 @@
+# Power BI temporary files
+*.tmp
+*.bak
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
