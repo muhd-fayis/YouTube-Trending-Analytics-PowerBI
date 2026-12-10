@@ -253,4 +253,3 @@ Through this project, I gained practical experience in:
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
