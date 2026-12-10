@@ -209,10 +209,10 @@ These measures support channel-level comparisons and help evaluate audience inte
 
 ## 📁 Repository Structure
 
-```text
+```
 ## 📁 Repository Structure
 
-```
+```text
 YouTube-Trending-Analytics-PowerBI/
 │
 ├── assets/
